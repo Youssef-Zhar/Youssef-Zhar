@@ -54,7 +54,7 @@ OFPPT — ISTA Témara · 2024–2026
 
 - **Email :** [youssefzh850@gmail.com](mailto:youssefzh850@gmail.com)
 - **LinkedIn :** [linkedin.com/in/youssef-zhar-a758853aa](https://linkedin.com/in/youssef-zhar-a758853aa/)
-- **Portfolio :** [portfolio-beta-one-jyc1duefh7.vercel.app](https://portfolio-beta-one-jyc1duefh7.vercel.app/)
+- **Portfolio :** [portfolio-beta-one-jyc1duefh7.vercel.app](https://portfolio-beta-one-jyc1duefh6.vercel.app/)
 - **GitHub :** [@Youssef-Zhar](https://github.com/Youssef-Zhar)
 
 Merci de visiter mon profil !
